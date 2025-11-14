@@ -1,0 +1,25 @@
+{
+    "name": "Ana Booker",
+    "age": 32,
+    "address": {
+        "street": "Jensen Viaduct",
+        "city": "Ryanside",
+        "state": "Pennsylvania",
+        "zip": "76859"
+    },
+    "contact": {
+        "phone": "921-957-1109x55922",
+        "servicePhone": "800125123"
+    },
+    "birthday": "1993-22-08",
+    "ip": "165.218.111.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Report no technology song. Health cultural tell really well effect. Dog read significant cover less.\nLife travel Republican within. Power lay thought ground could.",
+        "bio": "Each stop marriage move religious night require will. Discover nor kind.\nPush table list send. Very account peace. Likely level improve often indicate."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
