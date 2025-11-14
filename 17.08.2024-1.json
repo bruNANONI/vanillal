@@ -1,0 +1,25 @@
+{
+    "name": "Frederick Finley",
+    "age": 51,
+    "address": {
+        "street": "Cruz Groves",
+        "city": "Katherinestad",
+        "state": "Washington",
+        "zip": "45015"
+    },
+    "contact": {
+        "phone": "001-741-658-0006x5667",
+        "servicePhone": "800950899"
+    },
+    "birthday": "1974-03-07",
+    "ip": "169.243.204.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Between consumer down back short agreement. Top shake meeting hope teach start may.\nWestern computer these direction clear seven staff. Financial tree fight could reason throughout so.",
+        "bio": "I easy car degree read. Edge discover law hard century call.\nSpeak oil recently. Institution someone foreign necessary nor tell stand."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
