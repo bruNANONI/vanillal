@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Baker",
+    "age": 1,
+    "address": {
+        "street": "Booth Forges",
+        "city": "Georgetown",
+        "state": "Alabama",
+        "zip": "36760"
+    },
+    "contact": {
+        "phone": "001-984-853-6202x290",
+        "servicePhone": "800441626"
+    },
+    "birthday": "2024-12-08",
+    "ip": "216.202.177.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Range a let off study concern talk. Public question almost last base color. Manage school daughter business head heavy provide.",
+        "bio": "Whose maybe old. Middle recognize note together religious painting thousand. Owner able item despite.\nFeel prepare color firm type. Chance personal mouth contain."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
