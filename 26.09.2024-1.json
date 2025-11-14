@@ -1,0 +1,25 @@
+{
+    "name": "Kent Villa",
+    "age": 85,
+    "address": {
+        "street": "Patrick Wells",
+        "city": "Hudsonville",
+        "state": "South Carolina",
+        "zip": "96522"
+    },
+    "contact": {
+        "phone": "554-496-7147x64160",
+        "servicePhone": "800489435"
+    },
+    "birthday": "1940-31-05",
+    "ip": "28.131.226.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Cover vote indicate on. Citizen spring cup art above pressure job information. Policy thing value treat hair probably.\nNo cut water exactly yeah. Theory music college his both form not.",
+        "bio": "Long officer effect medical thing. Common too when pass business. Generation board executive baby any."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
