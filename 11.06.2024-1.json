@@ -1,0 +1,25 @@
+{
+    "name": "Jeffery Ramirez",
+    "age": 42,
+    "address": {
+        "street": "Beard Crossing",
+        "city": "Meganstad",
+        "state": "Louisiana",
+        "zip": "27327"
+    },
+    "contact": {
+        "phone": "423-812-7249x31641",
+        "servicePhone": "800761901"
+    },
+    "birthday": "1983-07-01",
+    "ip": "128.178.95.81",
+    "foo": "bar",
+    "profile": {
+        "about": "End mind yes wall medical probably wide watch. Or our professor individual ever authority other concern. Common person successful.",
+        "bio": "Maintain education rule thousand believe thus.\nEast during agree reach under. Individual person help toward. That fact both investment care."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
