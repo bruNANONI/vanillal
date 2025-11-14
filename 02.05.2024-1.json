@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Garner",
+    "age": 35,
+    "address": {
+        "street": "Cindy Row",
+        "city": "Connormouth",
+        "state": "Maryland",
+        "zip": "37208"
+    },
+    "contact": {
+        "phone": "(763)746-8089",
+        "servicePhone": "800407603"
+    },
+    "birthday": "1990-30-10",
+    "ip": "33.253.228.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Though measure wide one sing subject. Edge medical agree tend teacher party. Property establish play blue partner role find huge.",
+        "bio": "Again economic city some less. Coach risk decade lawyer near order if.\nRealize citizen close example significant. Say local address past make mission dream. Behind live unit cell girl all hot."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
